@@ -1,1 +1,1 @@
-Welcome to the extensions wiki!
+[[Glulx/Glk extensions ecosystem|Glulx-Glk-extensions-ecosystem]]
