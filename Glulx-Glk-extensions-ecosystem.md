@@ -1,5 +1,7 @@
 This page will list out the various Glulx/Glk features needed by Inform authors, along with the extensions which provide them, and the dependencies between them.
 
+[intfiction.org forum discussion](http://www.intfiction.org/forum/viewtopic.php?f=7&t=19605)
+
 # Events
 
 A system is needed to access the Glk event loop. There could be different ways of handling this.
