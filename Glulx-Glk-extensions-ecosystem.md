@@ -22,8 +22,9 @@ Provided by: Glulx Entry Points by Emily Short
 
 Many things should be possible:
  - input from different windows
- - canceling and resuming line input
+ - cancelling and resuming line input
  - converting types of input
+ - input echoing
 
 Provided by: Unified Glulx Input by Andrew Plotkin
 
