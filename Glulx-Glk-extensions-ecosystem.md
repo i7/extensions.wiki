@@ -18,7 +18,7 @@ Provided by: Glulx Entry Points by Emily Short
 
 When a game is restarted, restored, or a turn undone the game must ensure that it has correct references to the Glk objects which already exist. This is accomplished through providing an IdentifyGlkObject() function.
 
-Provided by: Glulx Entry Points by Emily Short
+Provided by: [Glk object recovery by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Glk%20object%20recovery.i7x)
 
 # Input control
 
