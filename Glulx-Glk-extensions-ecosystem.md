@@ -2,23 +2,23 @@ This page will list out the various Glulx/Glk features needed by Inform authors,
 
 [intfiction.org forum discussion](http://www.intfiction.org/forum/viewtopic.php?f=7&t=19605)
 
-# Events
-
-A system is needed to access the Glk event loop. There could be different ways of handling this.
-
-Provided by: [Glulx Entry Points by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Glulx%20Entry%20Points.i7x)
-
-# Feature (gestalt) checking
+# Testing interpreter features (gestalts)
 
 Phrases to check whether the interpreter supports various features
 
-Provided by: [Glulx Entry Points by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Glulx%20Entry%20Points.i7x)
+Provided by: [Glulx Definitions by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Glulx%20Definitions.i7x)
 
 # Glk object recovery
 
 When a game is restarted, restored, or a turn undone the game must ensure that it has correct references to the Glk objects which already exist. This is accomplished through providing an GGRecoverObjects() function.
 
-Provided by: [Glk object recovery by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Glk%20object%20recovery.i7x)
+Provided by: [Glk Object Recovery by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Glk%20Object%20Recovery.i7x)
+
+# Events
+
+A system is needed to access the Glk event loop. There could be different ways of handling this.
+
+Provided by: [Glulx Entry Points by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Glulx%20Entry%20Points.i7x)
 
 # Input control
 
@@ -38,4 +38,4 @@ Provided by: [Glulx Text Effects by Emily Short](https://github.com/i7/extension
 
 Provided by: [Flexible Windows by Jon Ingold](https://github.com/i7/extensions/blob/master/Jon%20Ingold/Flexible%20Windows.i7x)
 
-Depends on: [Events](#events), [Glk object recovery](#glk-object-recovery), [Text formatting](#text-formatting)
+Depends on: [Events](#events), [Testing interpreter features](#testing-interpreter-features-gestalts), [Text formatting](#text-formatting)
