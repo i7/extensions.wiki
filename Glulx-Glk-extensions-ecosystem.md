@@ -47,8 +47,18 @@ Provided by:
 Provided by:
 - [Glulx Text Effects by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Glulx%20Text%20Effects.i7x)
 
+# Hyperlinks
+
+Provided by:
+- [Hyperlinks by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Hyperlinks.i7x) (extremely minimal and not really supported)
+
 # Windows
 
 Provided by:
 - [Flexible Windows by Jon Ingold](https://github.com/i7/extensions/blob/master/Jon%20Ingold/Flexible%20Windows.i7x)
+- [Simple Graphical Window by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Simple%20Graphical%20Window.i7x)
+
+# Graphics
+
+Provided by:
 - [Simple Graphical Window by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Simple%20Graphical%20Window.i7x)
