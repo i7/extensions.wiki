@@ -46,6 +46,7 @@ Provided by:
 
 Provided by:
 - [Glulx Text Effects by Emily Short](https://github.com/i7/extensions/blob/master/Emily%20Short/Glulx%20Text%20Effects.i7x)
+- [Glk Text Formatting by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Glk%20Text%20Formatting.i7x)
 
 # Hyperlinks
 
