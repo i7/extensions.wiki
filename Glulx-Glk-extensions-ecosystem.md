@@ -51,6 +51,9 @@ Provided by:
 # Hyperlinks
 
 Provided by:
+- Gavin Lambert's system:
+  - [Hyperlinks by Gavin Lambert](https://github.com/i7/extensions/blob/master/Gavin%20Lambert/Hyperlinks.i7x)
+  - [Inline Hyperlinks by Gavin Lambert](https://github.com/i7/extensions/blob/master/Gavin%20Lambert/Inline%20Hyperlinks.i7x)
 - [Hyperlinks by Dannii Willis](https://github.com/i7/extensions/blob/master/Dannii%20Willis/Hyperlinks.i7x) (extremely minimal and not really supported)
 
 # Windows
