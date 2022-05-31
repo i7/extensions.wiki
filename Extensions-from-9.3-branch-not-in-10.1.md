@@ -25,6 +25,7 @@
 - Edward Griffiths/Adventure Book.i7x
 - Eric Eve/Conversation Rules.i7x
 - Eric Eve/NPC Implicit Actions.i7x
+- Emily Short/Approaches.i7x
 - Gavin Lambert/Enterable Underside.i7x
 - Gavin Lambert/Extended Banner.i7x
 - Jeff Nyman/Story Substrate.i7x
