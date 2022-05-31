@@ -70,6 +70,7 @@
 - Nathanael Nerode/Parser Error Number Bugfix.i7x
 - Graham Nelson/Rideable Vehicles.i7x
 - Friends of I7/6M62 Patches.i7x
+- Zed Lopez/Pseudodevices.i7x
 
 # Glk-stack dependent or related
 - Aaron Reed/Keyword Interface.i7x
