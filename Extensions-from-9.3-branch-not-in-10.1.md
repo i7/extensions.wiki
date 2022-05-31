@@ -32,6 +32,7 @@
 - Jesse McGrew/Dynamic Objects.i7x
 - Jesse McGrew/Dynamic Tables.i7x
 - John Clemens/Consolidated Multiple Actions.i7x
+- John Clemens/Scheduled Activities.i7x
 - Jon Ingold/Disambiguation Control.i7x
 - Leonardo Boselli/MilleUna World.i7x
 - Leonardo Boselli/MilleUna for Gargoyle with graphics.i7x
