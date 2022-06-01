@@ -1,4 +1,4 @@
-# Missing
+# Unported
 
 - AW Freyr/Hybrid Choices.i7x
 - Alice Grove/Common Commands Sidebar.i7x
@@ -25,15 +25,12 @@
 - Edward Griffiths/Adventure Book.i7x
 - Eric Eve/Conversation Rules.i7x
 - Eric Eve/NPC Implicit Actions.i7x
-- Emily Short/Approaches.i7x
 - Gavin Lambert/Enterable Underside.i7x
 - Gavin Lambert/Extended Banner.i7x
 - Jeff Nyman/Story Substrate.i7x
 - Jeff Sheets/Graphic Links.i7x
 - Jesse McGrew/Dynamic Objects.i7x
 - Jesse McGrew/Dynamic Tables.i7x
-- John Clemens/Consolidated Multiple Actions.i7x
-- John Clemens/Scheduled Activities.i7x
 - Jon Ingold/Disambiguation Control.i7x
 - Leonardo Boselli/MilleUna World.i7x
 - Leonardo Boselli/MilleUna for Gargoyle with graphics.i7x
@@ -43,6 +40,7 @@
 - Ron Newcomb/Command Prompt on Cue.i7x
 - Ron Newcomb/Phrases for Adaptive Pacing.i7x
 - Ron Newcomb/Rewrite the Command Line.i7x
+- Ron Newcomb/Real Date and Time.i7x
 - Sebastian Arg/Spanish Language.i7x
 - Xavid/Command Unit Testing.i7x
 - Xavid/Directional Disambiguation.i7x
@@ -51,20 +49,8 @@
 - Xavid/Object Matching.i7x
 - Xavid/Scenery Words.i7x
 - Xavid/Visible from a Distance.i7x
-- Zed Lopez/Char.i7x
 - Zed Lopez/Code.i7x
-- Zed Lopez/Custom Banner and Version.i7x
-- Zed Lopez/List Utilities.i7x
 - Zed Lopez/Parser Error Details.i7x
-- Zed Lopez/Strange Loopiness.i7x
-- Zed Lopez/Supercredits.i7x
-- Zed Lopez/Switch.i7x
-- Zed Lopez/Text Loops.i7x
-- Zed Lopez/Textile.i7x
-- Zed Lopez/Unicode File IO.i7x
-- Zed Lopez/Untrimmed Lines.i7x
-- Zed Lopez/Verbal Commands.i7x
-- Zed Lopez/Verbs.i7x
 
 # Fixes baked into v10
 - Nathanael Nerode/Parser Error Number Bugfix.i7x
@@ -96,7 +82,6 @@
 - Leonardo Boselli/Automap IT.i7x
 - Leonardo Boselli/Simple Graphical Window.i7x
 - Mark Tilford/Automap.i7x
-- Ron Newcomb/Real Date and Time.i7x
 - Sarah Morayati/Basic Real Time.i7x
 - Xavid/Graphical Map.i7x
 
@@ -107,12 +92,24 @@
 
 (the above *doesn't* include Unified Glulx Input which stands alone.)
 
-# Zed is working on
-- Brady Garvin/Object Kinds.i7x
-
-# Nathanael is working on
-- Taryn Michelle/Print Stage Detection.i7x
-- Matt Weiner/Indefinite Article Substitution Fix.i7x
+# Someone is working on
+- Taryn Michelle/Print Stage Detection.i7x (Nathanael)
+- Matt Weiner/Indefinite Article Substitution Fix.i7x (Nathanael)
+- Brady Garvin/Object Kinds.i7x (Zed)
+- Emily Short/Approaches.i7x (Zed)
+- John Clemens/Scheduled Activities.i7x (Zed)
+- John Clemens/Consolidated Multiple Actions.i7x
+- Zed Lopez/Char.i7x (Zed)
+- Zed Lopez/Custom Banner and Version.i7x (Zed)
+- Zed Lopez/Strange Loopiness.i7x (Zed)
+- Zed Lopez/Supercredits.i7x (Zed)
+- Zed Lopez/Switch.i7x (Zed)
+- Zed Lopez/Text Loops.i7x (Zed)
+- Zed Lopez/Textile.i7x (Zed)
+- Zed Lopez/Unicode File IO.i7x (Zed)
+- Zed Lopez/Untrimmed Lines.i7x (Zed)
+- Zed Lopez/Verbal Commands.i7x (Zed)
+- Zed Lopez/Verbs.i7x (Zed)
 
 # There is a successor for
 - Erik Temple/Undo Output Control.i7x (Undo Output Control by Nathanael Nerode)
