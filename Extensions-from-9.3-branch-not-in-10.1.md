@@ -2,9 +2,7 @@
 
 - AW Freyr/Hybrid Choices.i7x
 - Alice Grove/Common Commands Sidebar.i7x
-- Andrew Plotkin/Unified Glulx Input.i7x
 - B David Paulsen/Rapid Prototyping.i7x
-- Chris Conley/Conversation Builder.i7x
 - Daniel Gaskell/Volumetric Limiter.i7x
 - Daniel Stelzer/Alternate Lighting System.i7x
 - Daniel Stelzer/Command Casing.i7x
@@ -39,8 +37,6 @@
 - Mike Ciul/Scope Caching.i7x
 - Ron Newcomb/Command Prompt on Cue.i7x
 - Ron Newcomb/Phrases for Adaptive Pacing.i7x
-- Ron Newcomb/Rewrite the Command Line.i7x
-- Ron Newcomb/Real Date and Time.i7x
 - Sebastian Arg/Spanish Language.i7x
 - Xavid/Command Unit Testing.i7x
 - Xavid/Directional Disambiguation.i7x
@@ -49,14 +45,13 @@
 - Xavid/Object Matching.i7x
 - Xavid/Scenery Words.i7x
 - Xavid/Visible from a Distance.i7x
-- Zed Lopez/Code.i7x
 - Zed Lopez/Parser Error Details.i7x
 
-# Fixes baked into v10
-- Nathanael Nerode/Parser Error Number Bugfix.i7x
-- Graham Nelson/Rideable Vehicles.i7x
-- Friends of I7/6M62 Patches.i7x
-- Zed Lopez/Pseudodevices.i7x
+## Uses glk but not the Glk extension stack
+- Chris Conley/Conversation Builder.i7x
+- Ron Newcomb/Rewrite the Command Line.i7x
+- Ron Newcomb/Real Date and Time.i7x
+- Andrew Plotkin/Unified Glulx Input.i7x
 
 # Glk-stack dependent or related
 - Aaron Reed/Keyword Interface.i7x
@@ -85,20 +80,21 @@
 - Sarah Morayati/Basic Real Time.i7x
 - Xavid/Graphical Map.i7x
 
-
 ## Exist in v10's Internal
 - Emily Short/Glulx Entry Points.i7x
 - Emily Short/Glulx Text Effects.i7x
 
-(the above *doesn't* include Unified Glulx Input which stands alone.)
+# Fixes baked into v10
+- Nathanael Nerode/Parser Error Number Bugfix.i7x
+- Graham Nelson/Rideable Vehicles.i7x
+- Friends of I7/6M62 Patches.i7x
+- Zed Lopez/Pseudodevices.i7x
 
 # Someone is working on
 - Taryn Michelle/Print Stage Detection.i7x (Nathanael)
 - Matt Weiner/Indefinite Article Substitution Fix.i7x (Nathanael)
 - Brady Garvin/Object Kinds.i7x (Zed)
-- Emily Short/Approaches.i7x (Zed)
-- John Clemens/Scheduled Activities.i7x (Zed)
-- John Clemens/Consolidated Multiple Actions.i7x
+- John Clemens/Consolidated Multiple Actions.i7x (Zed)
 - Zed Lopez/Char.i7x (Zed)
 - Zed Lopez/Custom Banner and Version.i7x (Zed)
 - Zed Lopez/Strange Loopiness.i7x (Zed)
@@ -111,10 +107,22 @@
 - Zed Lopez/Verbal Commands.i7x (Zed)
 - Zed Lopez/Verbs.i7x (Zed)
 
-# There is a successor for
+# Has a successor
 - Erik Temple/Undo Output Control.i7x (Undo Output Control by Nathanael Nerode)
 
+# Glimmr
+
+While it would be cool if someone wanted to take on the big job of updating all of Glimmr, it probably isn't of huge benefit to prioritize updating for v10 these four, the only Glimmr extensions to have been updated for 6M62.
+
+- Erik Temple/Glimmr Canvas Animation.i7x
+- Erik Temple/Glimmr Canvas-Based Drawing.i7x
+- Erik Temple/Glimmr Drawing Commands.i7x
+- Erik Temple/Glimmr Graphic Hyperlinks.i7x
+
 # Vorple
+
+Per discussion in the [Updating extensions in the Github repo for I7 thread](https://intfiction.org/t/updating-extensions-in-the-github-repo-for-inform7-v10/55849/120), Vorple has its own canonical repo and it doesn't make sense to duplicate it in the Friends 10.1 branch.
+
 - Juhana Leinonen/Vorple Command Prompt Control.i7x
 - Juhana Leinonen/Vorple Element Manipulation.i7x
 - Juhana Leinonen/Vorple Hyperlinks.i7x
@@ -125,9 +133,6 @@
 - Juhana Leinonen/Vorple Tooltips.i7x
 - Juhana Leinonen/Vorple.i7x
 
-# Glimmr
-- Erik Temple/Glimmr Canvas Animation.i7x
-- Erik Temple/Glimmr Canvas-Based Drawing.i7x
-- Erik Temple/Glimmr Drawing Commands.i7x
-- Erik Temple/Glimmr Graphic Hyperlinks.i7x
+# Nonsense that doesn't warrant updating but might get it eventually anyway
 
+- Zed Lopez/Code.i7x
