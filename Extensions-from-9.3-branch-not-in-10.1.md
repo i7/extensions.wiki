@@ -26,7 +26,6 @@
 - Gavin Lambert/Enterable Underside.i7x
 - Gavin Lambert/Extended Banner.i7x
 - Jeff Nyman/Story Substrate.i7x
-- Jeff Sheets/Graphic Links.i7x
 - Jesse McGrew/Dynamic Objects.i7x
 - Jesse McGrew/Dynamic Tables.i7x
 - Jon Ingold/Disambiguation Control.i7x
@@ -72,6 +71,7 @@
 - Gavin Lambert/Inline Hyperlinks.i7x
 - Gavin Lambert/Title Page.i7x
 - Jeff Nyman/Supplemental.i7x
+- Jeff Sheets/Graphic Links.i7x
 - Jon Ingold/Flexible Windows.i7x
 - Jon Ingold/Title Page.i7x
 - Leonardo Boselli/Automap IT.i7x
