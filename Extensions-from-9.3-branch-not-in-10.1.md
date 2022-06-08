@@ -18,7 +18,6 @@
 - Dannii Willis/JSON.i7x
 - Dannii Willis/Startup Precomputation.i7x
 - Dannii Willis/Xorshift.i7x
-- David Corbett/Mobile Doors.i7x
 - David Ratliff/Armed.i7x
 - Edward Griffiths/Adventure Book.i7x
 - Eric Eve/Conversation Rules.i7x
@@ -94,6 +93,7 @@
 - Taryn Michelle/Print Stage Detection.i7x (Nathanael)
 - Matt Weiner/Indefinite Article Substitution Fix.i7x (Nathanael)
 - Brady Garvin/Object Kinds.i7x (Zed)
+- David Corbett/Mobile Doors.i7x (Zed)
 - John Clemens/Consolidated Multiple Actions.i7x (Zed)
 - Zed Lopez/Char.i7x (Zed)
 - Zed Lopez/Custom Banner and Version.i7x (Zed)
