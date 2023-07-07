@@ -12,7 +12,6 @@
 - Daniel Stelzer/Hidden Prompt.i7x
 - Daniel Stelzer/Runtime Replacements.i7x
 - Daniel Stelzer/Subcommands.i7x
-- Dannii Willis/Alternative Startup Rules.i7x
 - Dannii Willis/Data Structures.i7x
 - Dannii Willis/Infra Undo.i7x
 - Dannii Willis/JSON.i7x
@@ -25,8 +24,6 @@
 - Gavin Lambert/Enterable Underside.i7x
 - Gavin Lambert/Extended Banner.i7x
 - Jeff Nyman/Story Substrate.i7x
-- Jesse McGrew/Dynamic Objects.i7x
-- Jesse McGrew/Dynamic Tables.i7x
 - Jon Ingold/Disambiguation Control.i7x
 - Leonardo Boselli/MilleUna World.i7x
 - Leonardo Boselli/MilleUna for Gargoyle with graphics.i7x
@@ -84,9 +81,10 @@
 - Emily Short/Glulx Text Effects.i7x
 
 # Fixes baked into v10
-- Nathanael Nerode/Parser Error Number Bugfix.i7x
-- Graham Nelson/Rideable Vehicles.i7x
+- Dannii Willis/Alternative Startup Rules.i7x
 - Friends of I7/6M62 Patches.i7x
+- Graham Nelson/Rideable Vehicles.i7x
+- Nathanael Nerode/Parser Error Number Bugfix.i7x
 - Zed Lopez/Pseudodevices.i7x
 
 # Someone is working on
