@@ -1,6 +1,5 @@
 # Unported
 
-- AW Freyr/Hybrid Choices.i7x
 - Alice Grove/Common Commands Sidebar.i7x
 - B David Paulsen/Rapid Prototyping.i7x
 - Daniel Gaskell/Volumetric Limiter.i7x
@@ -11,7 +10,6 @@
 - Daniel Stelzer/Empty Command Handling.i7x
 - Daniel Stelzer/Hidden Prompt.i7x
 - Daniel Stelzer/Runtime Replacements.i7x
-- Daniel Stelzer/Subcommands.i7x
 - Dannii Willis/Data Structures.i7x
 - Dannii Willis/Infra Undo.i7x
 - Dannii Willis/JSON.i7x
@@ -21,8 +19,6 @@
 - Edward Griffiths/Adventure Book.i7x
 - Eric Eve/Conversation Rules.i7x
 - Eric Eve/NPC Implicit Actions.i7x
-- Gavin Lambert/Enterable Underside.i7x
-- Gavin Lambert/Extended Banner.i7x
 - Jeff Nyman/Story Substrate.i7x
 - Jon Ingold/Disambiguation Control.i7x
 - Leonardo Boselli/MilleUna World.i7x
