@@ -45,7 +45,6 @@
 - Andrew Plotkin/Unified Glulx Input.i7x
 
 # Glk-stack dependent or related
-- Aaron Reed/Keyword Interface.i7x
 - Daniel Stelzer/Inline Hyperlinks.i7x
 - Daniel Stelzer/Music.i7x
 - Dannii Willis/Benchmarking.i7x
