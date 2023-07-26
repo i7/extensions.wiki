@@ -1,11 +1,7 @@
 # Unported
 
 ## Priorities
-
-- Dannii Willis/Xorshift.i7x
-- Eric Eve/Conversation Rules.i7x
 - Eric Eve/NPC Implicit Actions.i7x
-- Mike Ciul/Scope Caching.i7x
 
 ## Others
 
@@ -93,7 +89,6 @@
 - Taryn Michelle/Print Stage Detection.i7x (Nathanael)
 - Matt Weiner/Indefinite Article Substitution Fix.i7x (Nathanael)
 - Brady Garvin/Object Kinds.i7x (Zed)
-- David Corbett/Mobile Doors.i7x (Zed)
 - Zed Lopez/Char.i7x (Zed)
 - Zed Lopez/Custom Banner and Version.i7x (Zed)
 - Zed Lopez/Strange Loopiness.i7x (Zed)
@@ -107,9 +102,12 @@
 - Zed Lopez/Verbs.i7x (Zed)
 
 # newly ported to 10.2
-
 - John Clemens/Consolidated Multiple actions
 - Xavid/Object Matching.i7x
+- Dannii Willis/Xorshift.i7x
+- Eric Eve/Conversation Rules.i7x
+- Mike Ciul/Scope Caching.i7x
+- David Corbett/Mobile Doors.i7x 
 
 # Has a successor
 - Erik Temple/Undo Output Control.i7x (Undo Output Control by Nathanael Nerode)
