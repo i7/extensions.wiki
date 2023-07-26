@@ -1,5 +1,14 @@
 # Unported
 
+## Priorities
+
+- Dannii Willis/Xorshift.i7x
+- Eric Eve/Conversation Rules.i7x
+- Eric Eve/NPC Implicit Actions.i7x
+- Mike Ciul/Scope Caching.i7x
+
+## Others
+
 - Alice Grove/Common Commands Sidebar.i7x
 - B David Paulsen/Rapid Prototyping.i7x
 - Daniel Gaskell/Volumetric Limiter.i7x
@@ -14,18 +23,14 @@
 - Dannii Willis/Infra Undo.i7x
 - Dannii Willis/JSON.i7x
 - Dannii Willis/Startup Precomputation.i7x
-- Dannii Willis/Xorshift.i7x
 - David Ratliff/Armed.i7x
 - Edward Griffiths/Adventure Book.i7x
-- Eric Eve/Conversation Rules.i7x
-- Eric Eve/NPC Implicit Actions.i7x
 - Jeff Nyman/Story Substrate.i7x
 - Jon Ingold/Disambiguation Control.i7x
 - Leonardo Boselli/MilleUna World.i7x
 - Leonardo Boselli/MilleUna for Gargoyle with graphics.i7x
 - Leonardo Boselli/Simple HTML Window.i7x
 - Matt Weiner/Responsive Disambiguation for 6M62.i7x
-- Mike Ciul/Scope Caching.i7x
 - Ron Newcomb/Command Prompt on Cue.i7x
 - Ron Newcomb/Phrases for Adaptive Pacing.i7x
 - Sebastian Arg/Spanish Language.i7x
@@ -33,7 +38,6 @@
 - Xavid/Directional Disambiguation.i7x
 - Xavid/Expanded Understanding.i7x
 - Xavid/Liquids.i7x
-- Xavid/Object Matching.i7x
 - Xavid/Scenery Words.i7x
 - Xavid/Visible from a Distance.i7x
 - Zed Lopez/Parser Error Details.i7x
@@ -45,12 +49,8 @@
 - Andrew Plotkin/Unified Glulx Input.i7x
 
 # Glk-stack dependent or related
-- Aaron Reed/Keyword Interface.i7x
 - Daniel Stelzer/Inline Hyperlinks.i7x
 - Daniel Stelzer/Music.i7x
-- Dannii Willis/Benchmarking.i7x
-- Dannii Willis/Glk Events.i7x
-- Dannii Willis/Glk Object Recovery.i7x
 - Emily Short/Basic Hyperlinks.i7x
 - Emily Short/Location Images.i7x
 - Emily Short/Simple Graphical Window.i7x
@@ -72,7 +72,7 @@
 - Sarah Morayati/Basic Real Time.i7x
 - Xavid/Graphical Map.i7x
 
-## Exist in v10's Internal
+## *No longer* Exist in v10's Internal
 - Emily Short/Glulx Entry Points.i7x
 - Emily Short/Glulx Text Effects.i7x
 
@@ -82,13 +82,18 @@
 - Graham Nelson/Rideable Vehicles.i7x
 - Nathanael Nerode/Parser Error Number Bugfix.i7x
 - Zed Lopez/Pseudodevices.i7x
+- andrew Plotkin/Unicode Parser.i7x (hadn't been in 9.3, now in 10.2 only)
+
+# Superseded by Glk Kit
+- Dannii Willis/Glk Events.i7x
+- Dannii Willis/Glk Object Recovery.i7x
+- Dannii Willis/Glulx Definitions
 
 # Someone is working on
 - Taryn Michelle/Print Stage Detection.i7x (Nathanael)
 - Matt Weiner/Indefinite Article Substitution Fix.i7x (Nathanael)
 - Brady Garvin/Object Kinds.i7x (Zed)
 - David Corbett/Mobile Doors.i7x (Zed)
-- John Clemens/Consolidated Multiple Actions.i7x (Zed)
 - Zed Lopez/Char.i7x (Zed)
 - Zed Lopez/Custom Banner and Version.i7x (Zed)
 - Zed Lopez/Strange Loopiness.i7x (Zed)
@@ -101,8 +106,14 @@
 - Zed Lopez/Verbal Commands.i7x (Zed)
 - Zed Lopez/Verbs.i7x (Zed)
 
+# newly ported to 10.2
+
+- John Clemens/Consolidated Multiple actions
+- Xavid/Object Matching.i7x
+
 # Has a successor
 - Erik Temple/Undo Output Control.i7x (Undo Output Control by Nathanael Nerode)
+- Dannii Willis/Benchmarking.i7x (Benchmarking Core by Dannii Willis)
 
 # Glimmr
 
